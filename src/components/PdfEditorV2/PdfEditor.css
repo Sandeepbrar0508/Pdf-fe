@@ -1,0 +1,143 @@
+/* Basic PDF Editor Styles */
+
+.pdf-editor-v2 {
+  display: flex;
+  flex-direction: column;
+  height: 100vh;
+  background-color: #f5f5f5;
+}
+
+.editor-toolbar {
+  background: white;
+  border-bottom: 1px solid #e5e7eb;
+  padding: 1rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.pdf-viewer-container {
+  flex: 1;
+  overflow: auto;
+  padding: 2rem;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+}
+
+/* Professional Text Editing Styles - Sejda-style */
+.text-overlay {
+  position: absolute;
+}
+
+/* Original text items */
+.text-item-original {
+  transition: all 0.2s ease;
+  outline: none;
+  border: 1px solid transparent;
+  box-sizing: border-box;
+}
+
+.text-item-original:hover {
+  background-color: rgba(59, 130, 246, 0.1) !important;
+  border: 1px solid rgba(59, 130, 246, 0.3);
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+}
+
+.text-item-original:focus {
+  background-color: rgba(59, 130, 246, 0.15) !important;
+  border: 2px solid #3b82f6 !important;
+  box-shadow: 0 0 0 3px rgba(59, 130, 246, 0.1);
+  z-index: 20 !important;
+}
+
+/* Edited text items */
+.text-item-edited {
+  background: linear-gradient(135deg, #f8faff 0%, #e3f2fd 100%);
+  border: 1px solid #93c5fd;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+  transition: all 0.2s ease;
+  outline: none;
+  box-sizing: border-box;
+}
+
+.text-item-edited:hover {
+  background: linear-gradient(135deg, #e3f2fd 0%, #bbdefb 100%);
+  border-color: #60a5fa;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.15);
+  transform: translateY(-1px);
+}
+
+.text-item-edited:focus {
+  background: #e3f2fd !important;
+  border: 2px solid #1976d2 !important;
+  box-shadow: 0 0 0 3px rgba(25, 118, 210, 0.2);
+  z-index: 25 !important;
+}
+
+/* Text selection styling */
+.text-item-original::selection,
+.text-item-edited::selection {
+  background-color: #3b82f6;
+  color: white;
+}
+
+/* Cursor styles */
+.text-item-original,
+.text-item-edited {
+  cursor: text;
+}
+
+.text-item-original:hover,
+.text-item-edited:hover {
+  cursor: text;
+}
+
+.text-overlay > * {
+  pointer-events: auto;
+}
+
+.inline-text-editor {
+  position: absolute;
+  cursor: pointer;
+  user-select: none;
+  padding: 2px;
+  border-radius: 2px;
+  transition: background-color 0.2s ease;
+}
+
+.inline-text-editor:hover {
+  background-color: rgba(255, 255, 0, 0.3);
+}
+
+.inline-text-editor.selected {
+  background-color: rgba(59, 130, 246, 0.2);
+  outline: 1px solid #3b82f6;
+}
+
+.inline-text-editor {
+  white-space: nowrap;
+  line-height: 1;
+  transform-origin: left top;
+}
+
+/* Loading and error states */
+.pdf-loading,
+.pdf-error {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 24rem;
+  font-size: 1.125rem;
+}
+
+.pdf-error {
+  color: #ef4444;
+}
+
+/* Canvas styles */
+canvas {
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  border: 1px solid #e5e7eb;
+  background: white;
+}

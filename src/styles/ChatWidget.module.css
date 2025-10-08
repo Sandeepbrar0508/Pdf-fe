@@ -1,0 +1,59 @@
+.chat-widget::-webkit-scrollbar {
+  width: 6px;
+  background: #f1f1f1;
+}
+.chat-widget::-webkit-scrollbar-thumb {
+  background: #cbd5e1;
+  border-radius: 3px;
+}
+
+/* Formatted response styles */
+.chat-widget .formatted-response {
+  line-height: 1.5;
+  font-weight: normal; /* Ensure normal weight by default */
+}
+
+.chat-widget .formatted-response h3 {
+  font-weight: 600;
+  margin-bottom: 4px;
+  color: inherit;
+}
+
+.chat-widget .formatted-response ul,
+.chat-widget .formatted-response ol {
+  margin: 8px 0;
+  padding-left: 16px;
+  font-weight: normal;
+}
+
+.chat-widget .formatted-response li {
+  margin: 2px 0;
+  font-weight: normal;
+}
+
+.chat-widget .formatted-response p {
+  margin: 6px 0;
+  font-weight: normal;
+}
+
+.chat-widget .formatted-response span {
+  font-weight: normal;
+}
+
+.chat-widget .formatted-response strong {
+  font-weight: 600;
+}
+
+.chat-widget .formatted-response em {
+  font-style: italic;
+  font-weight: normal;
+}
+
+.chat-widget .formatted-response code {
+  background: rgba(0, 0, 0, 0.1);
+  padding: 2px 4px;
+  border-radius: 3px;
+  font-size: 11px;
+  font-family: monospace;
+  font-weight: normal;
+}
